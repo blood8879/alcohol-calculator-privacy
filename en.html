@@ -187,7 +187,7 @@
             <table>
                 <tr><th>Service</th><th>Purpose</th><th>Information</th></tr>
                 <tr><td>Google AdMob</td><td>Showing and measuring ads, analytics, preventing fraud</td><td>IP address (which may be used to estimate your approximate location), device identifiers such as the advertising ID and app set ID, app launches and ad interactions, diagnostics such as crashes and performance</td></tr>
-                <tr><td>Google Analytics for Firebase</td><td>Understanding how the app is used</td><td>App instance identifier, advertising ID, approximate location derived from the IP address, device and OS information, screens and features used (see below)</td></tr>
+                <tr><td>Google Analytics for Firebase</td><td>Understanding how the app is used</td><td>App instance identifier, device identifiers such as the advertising ID, approximate location derived from the IP address, device and OS information, screens and features used (see below)</td></tr>
                 <tr><td>Firebase Crashlytics</td><td>Diagnosing crashes</td><td>Crash logs, app state and device and OS information at the time of a crash, installation identifier</td></tr>
                 <tr><td>Firebase installations and messaging libraries</td><td>Telling app installations apart (included with the notification library)</td><td>Installation identifier and messaging token, app version, device and OS information. The app does not use push notifications sent from a server</td></tr>
                 <tr><td>Google User Messaging Platform</td><td>Managing consent for ads and analytics</td><td>Consent status, and device and app information used to check whether a consent form is needed in your region</td></tr>
@@ -205,7 +205,7 @@
             </ul>
             <h2>4. Retention and deletion</h2>
             <ul>
-                <li>Information on your device is removed when you delete individual items in the app, clear the app's data in Android settings, or uninstall the app. If you reinstall the app, it may be restored from your Google account backup.</li>
+                <li>When you delete a record in the app, it disappears from the list, but a copy may remain in the previous copy kept for recovery. Some information, such as weight and gender, cannot be deleted separately in the app. To remove everything, clear the app's data in Android settings or uninstall the app. If you reinstall the app, it may be restored from your Google account backup.</li>
                 <li>Delete backed-up information in your Google account settings.</li>
                 <li>Information collected by Google is kept according to the settings of each service and Google's retention policies. Because the app has no user accounts, the developer may be unable to tell which analytics data belongs to whom. Send questions about deletion to the address below.</li>
             </ul>
